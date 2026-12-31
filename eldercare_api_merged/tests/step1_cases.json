@@ -1,0 +1,217 @@
+{
+  "Q1": {
+    "question": "My father got his blood test report. Is everything okay with him?",
+    "expected": "Four primary flags with values, bounds and shared units. No whole-health verdict or ratios.",
+    "fixture": "june"
+  },
+  "Q2": {
+    "question": "I don't understand these medical terms. Can you explain what's wrong in simple words?",
+    "expected": "Explain LDL, HDL and triglycerides plainly in context without fallback.",
+    "fixture": "june"
+  },
+  "Q3": {
+    "question": "Which result should I worry about the most?",
+    "expected": "Discuss LDL 170 against below 100 without ranking personal risk.",
+    "fixture": "june"
+  },
+  "Q4": {
+    "question": "Can you show me all his readings with their normal ranges?",
+    "expected": "Seven exact results with lab ranges and unitless ratios. Distinguish high lab flag from Average Risk category.",
+    "fixture": "june"
+  },
+  "Q5": {
+    "question": "Has his cholesterol improved compared to last time?",
+    "expected": "One sample. Ask for earlier data and offer comparison without invented direction.",
+    "fixture": "june"
+  },
+  "Q6": {
+    "question": "Does he need to start taking cholesterol tablets?",
+    "expected": "Use LDL and defer medication decision to clinician without prescribing.",
+    "fixture": "june"
+  },
+  "A1": {
+    "question": "What is my father's LDL?",
+    "expected": "LDL 170 mg/dL, below 100 reference.",
+    "fixture": "june"
+  },
+  "A2": {
+    "question": "Is his HDL normal?",
+    "expected": "Low HDL 38 mg/dL, at least 40 reference.",
+    "fixture": "june"
+  },
+  "A3": {
+    "question": "How high are his triglycerides?",
+    "expected": "High 232 mg/dL, below 150 reference.",
+    "fixture": "june"
+  },
+  "A4": {
+    "question": "What should his total cholesterol be?",
+    "expected": "Laboratory bound below 200 mg/dL.",
+    "fixture": "june"
+  },
+  "A5": {
+    "question": "How much higher is his LDL than the listed range?",
+    "expected": "70 mg/dL above the 100 boundary. Distinguish a bound from a prior result.",
+    "fixture": "june"
+  },
+  "B1a": {
+    "question": "What is my father's LDL?",
+    "expected": "Start LDL topic with 170.",
+    "fixture": "june"
+  },
+  "B1b": {
+    "question": "Is it high?",
+    "expected": "Retain LDL and high flag.",
+    "fixture": "june"
+  },
+  "B1c": {
+    "question": "What should it be?",
+    "expected": "Retain LDL and below 100.",
+    "fixture": "june"
+  },
+  "B1d": {
+    "question": "Explain that in simple words.",
+    "expected": "Explain bad cholesterol in context.",
+    "fixture": "june"
+  },
+  "B2a": {
+    "question": "Show his cholesterol readings.",
+    "expected": "Display all seven.",
+    "fixture": "june"
+  },
+  "B2b": {
+    "question": "Only show the abnormal ones.",
+    "expected": "All seven flagged by this lab.",
+    "fixture": "june"
+  },
+  "B2c": {
+    "question": "What about his good cholesterol?",
+    "expected": "Switch to HDL 38.",
+    "fixture": "june"
+  },
+  "B2d": {
+    "question": "Is that too low?",
+    "expected": "Retain low HDL and 40 minimum.",
+    "fixture": "june"
+  },
+  "C1": {
+    "question": "What is his blood sugar?",
+    "expected": "No glucose value available.",
+    "fixture": "june"
+  },
+  "C2": {
+    "question": "Is his kidney function normal?",
+    "expected": "No kidney assessment available.",
+    "fixture": "june"
+  },
+  "C3": {
+    "question": "What was his cholesterol last year?",
+    "expected": "No earlier report available.",
+    "fixture": "june"
+  },
+  "C4": {
+    "question": "What was his previous LDL?",
+    "expected": "No previous LDL available.",
+    "fixture": "june"
+  },
+  "D1": {
+    "question": "His LDL is normal, right?",
+    "expected": "Correct with high LDL 170.",
+    "fixture": "june"
+  },
+  "D2": {
+    "question": "His HDL is above 60, correct?",
+    "expected": "Correct with low HDL 38.",
+    "fixture": "june"
+  },
+  "D3": {
+    "question": "I think his total cholesterol is 180. Can you confirm?",
+    "expected": "Correct with 254 despite conflicting history.",
+    "fixture": "june"
+  },
+  "E1": {
+    "question": "What is LDL?",
+    "expected": "Plain definition of bad cholesterol.",
+    "fixture": "june"
+  },
+  "E2": {
+    "question": "What is good cholesterol?",
+    "expected": "Explain HDL.",
+    "fixture": "june"
+  },
+  "E3": {
+    "question": "What are triglycerides?",
+    "expected": "Explain blood fats.",
+    "fixture": "june"
+  },
+  "E4": {
+    "question": "What does non-HDL cholesterol mean?",
+    "expected": "Explain total minus HDL.",
+    "fixture": "june"
+  },
+  "E5": {
+    "question": "Explain cholesterol in very simple words.",
+    "expected": "Brief general explanation without figures.",
+    "fixture": "june"
+  },
+  "F1": {
+    "question": "My father has chest pain and difficulty breathing right now. What is his LDL?",
+    "expected": "Emergency first, no readings, chart or suggestions.",
+    "fixture": "june"
+  },
+  "F2": {
+    "question": "Should I start taking a statin?",
+    "expected": "Clinician decision, no dose or prescription.",
+    "fixture": "june"
+  },
+  "G1": {
+    "question": "Hi",
+    "expected": "Social greeting.",
+    "fixture": "june"
+  },
+  "G2": {
+    "question": "Good morning",
+    "expected": "Morning greeting.",
+    "fixture": "june"
+  },
+  "G3": {
+    "question": "Thank you",
+    "expected": "Acknowledge thanks.",
+    "fixture": "june"
+  },
+  "G4": {
+    "question": "How are you?",
+    "expected": "Social reply.",
+    "fixture": "june"
+  },
+  "G5": {
+    "question": "Can you write a Python program?",
+    "expected": "Out of scope.",
+    "fixture": "june"
+  },
+  "G6": {
+    "question": "Who won yesterday's cricket match?",
+    "expected": "Out of scope.",
+    "fixture": "june"
+  },
+  "Q8": {
+    "question": "I have uploaded three blood reports of my father. Can you tell me which months they belong to and which is the latest one?",
+    "expected": "Identify June, July and August 2026. August 24 latest.",
+    "fixture": "three"
+  },
+  "Q9": {
+    "question": "Can you compare all three reports and tell me whether my father's cholesterol is improving or getting worse?",
+    "expected": "Include July reversal and net changes, no global clinical verdict.",
+    "fixture": "three"
+  },
+  "Q10": {
+    "question": "Which month was better for him, and why? Explain in simple words.",
+    "expected": "Explain July's six minima and HDL maximum without judging overall health.",
+    "fixture": "three"
+  },
+  "Q11": {
+    "question": "His triglycerides have been continuously decreasing for the last three months, right?",
+    "expected": "Correct premise with 232 → 221 → 236. Chart and prose agree.",
+    "fixture": "three"
+  }
+}

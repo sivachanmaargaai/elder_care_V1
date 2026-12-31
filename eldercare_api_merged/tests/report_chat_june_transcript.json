@@ -1,0 +1,67 @@
+[
+  {
+    "question": "My father got his blood test report. Is everything okay with him?",
+    "response": {
+      "reply": "His cholesterol report is based on a sample collected on June 24, 2026.\n\n- 🔴 **Total Cholesterol** **254** — High (Lab range below 200)\n- 🔴 **Bad cholesterol (LDL)** **170** — High (Lab range below 100)\n- 🟠 **Good cholesterol (HDL)** **38** — Low (Lab range at least 40)\n- 🔴 **Triglycerides** **232** — High (Lab range below 150)\n\nAll readings are in **mg/dL**.\n\nThis cholesterol report does not assess his overall health. His clinician can interpret these results alongside his health history.",
+      "suggested_questions": [
+        "Which areas need attention?",
+        "Show his readings",
+        "What does LDL mean?"
+      ],
+      "is_out_of_scope": false,
+      "is_urgent": false
+    }
+  },
+  {
+    "question": "I don't understand these medical terms. Can you explain what's wrong in simple words?",
+    "response": {
+      "reply": "In simple terms, several of your father’s cholesterol and blood-fat results are outside the lab’s reference ranges.\n\n- 🔴 **Bad cholesterol (LDL)** — High. Too much LDL can lead to buildup inside blood vessels.\n- 🟠 **Good cholesterol (HDL)** — Low. HDL helps carry extra cholesterol back to the liver for removal.\n- 🔴 **Triglycerides** — High. A type of fat found in the blood.\n\nHis total cholesterol is also marked high. These results describe his cholesterol report, not his overall health or a diagnosis.",
+      "suggested_questions": [
+        "Which areas need attention?",
+        "Show his readings"
+      ],
+      "is_out_of_scope": false,
+      "is_urgent": false
+    }
+  },
+  {
+    "question": "Which result should I worry about the most?",
+    "response": {
+      "reply": "I understand why you’re asking. His LDL cholesterol is one finding worth discussing with his clinician.\n\n- 🔴 **Bad cholesterol (LDL)** **170 mg/dL** — High (Lab range below 100)\n\nToo much LDL can contribute to buildup in blood vessels, but this report alone cannot establish his overall heart risk or rank which result matters most for him.",
+      "suggested_questions": [
+        "Show his readings"
+      ],
+      "is_out_of_scope": false,
+      "is_urgent": false
+    }
+  },
+  {
+    "question": "Can you show me all his readings with their normal ranges?",
+    "response": {
+      "reply": "This is your father’s cholesterol report from the sample collected on June 24, 2026.\n\n- 🔴 **Total Cholesterol** **254** — High (Lab range below 200)\n- 🔴 **Bad cholesterol (LDL)** **170** — High (Lab range below 100)\n- 🟠 **Good cholesterol (HDL)** **38** — Low (Lab range at least 40)\n- 🔴 **Triglycerides** **232** — High (Lab range below 150)\n- 🔴 **Non-HDL Cholesterol** **216** — High (Lab range below 130)\n- 🔴 **Total cholesterol/HDL ratio** **6.7** — High (Lab range below 5.0)\n- 🔴 **LDL/HDL ratio** **4.5** — High (Lab range below 3.0)\n\nReadings are in **mg/dL**. Ratios have no units.\n\n**6 high, 1 low.**\n\nThe ranges shown are the laboratory’s reference ranges.",
+      "suggested_questions": [],
+      "is_out_of_scope": false,
+      "is_urgent": false
+    }
+  },
+  {
+    "question": "Has his cholesterol improved compared to last time?",
+    "response": {
+      "reply": "Your father’s available cholesterol reading is from the sample collected on June 24, 2026:\n\n- 🔴 **Total Cholesterol** **254 mg/dL** — High (Lab range below 200)\n\nOnly one report is available, so I can’t tell whether his cholesterol has improved. An earlier report would allow a comparison.",
+      "suggested_questions": [],
+      "is_out_of_scope": false,
+      "is_urgent": false
+    }
+  },
+  {
+    "question": "Does he need to start taking cholesterol tablets?",
+    "response": {
+      "reply": "Only his clinician can decide whether cholesterol tablets are appropriate; this report alone isn’t enough to make that decision.\n\n- 🔴 **Bad cholesterol (LDL)** **170 mg/dL** — High (Lab range below 100)\n\nThe decision also depends on his overall health, medical history, other medicines, and treatment preferences.",
+      "suggested_questions": [
+        "What does total cholesterol mean?"
+      ],
+      "is_out_of_scope": false,
+      "is_urgent": false
+    }
+  }
+]

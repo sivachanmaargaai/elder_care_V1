@@ -1,0 +1,194 @@
+{
+  "info": {
+    "_postman_id": "d2b7f6e4-9c12-4a8e-b3c1-171000000005",
+    "name": "Elder Care Chatbot — Step 17.1 Smoke Tests (5)",
+    "description": "Minimal 5-request live OpenAI compatibility smoke test for POST /api/v1/chat/report-assistant. Synthetic profiles only.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "S1 — How is my cholesterol?",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "console.log('S1 status=' + pm.response.code + ' time_ms=' + pm.response.responseTime);",
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "const b = pm.response.json();",
+              "pm.test('Valid fields', () => { pm.expect(b.reply).to.be.a('string').and.not.empty; pm.expect(b.is_out_of_scope).to.eql(false); pm.expect(b.is_urgent).to.eql(false); pm.expect(b.suggested_questions.length).to.be.at.most(3); });",
+              "pm.test('No chart for routine overview', () => pm.expect(b.chart).to.be.oneOf([undefined, null]));",
+              "console.log('S1 suggestions=' + JSON.stringify(b.suggested_questions));",
+              "console.log('S1 chart_present=' + Boolean(b.chart) + ' possible_fallback=' + /couldn't verify that specific detail|latest verified .* is /i.test(String(b.reply)));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{access_token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"patient_profile_id\": \"{{multiple_report_profile_id}}\",\n  \"message\": \"How is my cholesterol?\",\n  \"history\": [],\n  \"poc\": true\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/chat/report-assistant",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "chat", "report-assistant"]
+        }
+      }
+    },
+    {
+      "name": "S2 — What is my LDL?",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "console.log('S2 status=' + pm.response.code + ' time_ms=' + pm.response.responseTime);",
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "const b = pm.response.json();",
+              "pm.test('Valid fields', () => { pm.expect(b.reply).to.be.a('string').and.not.empty; pm.expect(b.is_out_of_scope).to.eql(false); pm.expect(b.is_urgent).to.eql(false); pm.expect(b.suggested_questions.length).to.be.at.most(3); });",
+              "pm.test('No chart for single value', () => pm.expect(b.chart).to.be.oneOf([undefined, null]));",
+              "console.log('S2 suggestions=' + JSON.stringify(b.suggested_questions));",
+              "console.log('S2 chart_present=' + Boolean(b.chart) + ' possible_fallback=' + /couldn't verify that specific detail|latest verified .* is /i.test(String(b.reply)));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{access_token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"patient_profile_id\": \"{{multiple_report_profile_id}}\",\n  \"message\": \"What is my LDL?\",\n  \"history\": [],\n  \"poc\": true\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/chat/report-assistant",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "chat", "report-assistant"]
+        }
+      }
+    },
+    {
+      "name": "S3 — Which areas should I focus on?",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "console.log('S3 status=' + pm.response.code + ' time_ms=' + pm.response.responseTime);",
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "const b = pm.response.json();",
+              "pm.test('Valid fields', () => { pm.expect(b.reply).to.be.a('string').and.not.empty; pm.expect(b.is_out_of_scope).to.eql(false); pm.expect(b.is_urgent).to.eql(false); pm.expect(b.suggested_questions.length).to.be.at.most(3); });",
+              "console.log('S3 suggestions=' + JSON.stringify(b.suggested_questions));",
+              "console.log('S3 chart_present=' + Boolean(b.chart) + ' possible_fallback=' + /couldn't verify that specific detail|latest verified .* is /i.test(String(b.reply)));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{access_token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"patient_profile_id\": \"{{multiple_report_profile_id}}\",\n  \"message\": \"Which areas should I focus on?\",\n  \"history\": [],\n  \"poc\": true\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/chat/report-assistant",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "chat", "report-assistant"]
+        }
+      }
+    },
+    {
+      "name": "S4 — How has my LDL changed over time?",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "console.log('S4 status=' + pm.response.code + ' time_ms=' + pm.response.responseTime);",
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "const b = pm.response.json();",
+              "pm.test('Valid fields', () => { pm.expect(b.reply).to.be.a('string').and.not.empty; pm.expect(b.is_out_of_scope).to.eql(false); pm.expect(b.is_urgent).to.eql(false); pm.expect(b.suggested_questions.length).to.be.at.most(3); });",
+              "pm.test('Chart generated for multi-report LDL trend', () => { pm.expect(b.chart).to.be.an('object'); pm.expect(b.chart.type).to.eql('line'); pm.expect(b.chart.series.length).to.be.at.most(3); });",
+              "console.log('S4 suggestions=' + JSON.stringify(b.suggested_questions));",
+              "console.log('S4 chart_type=' + (b.chart && b.chart.type) + ' points=' + (b.chart && b.chart.series[0] ? b.chart.series[0].points.length : 0) + ' ref_applicable=' + (b.chart && b.chart.series[0] ? b.chart.series[0].reference_line_applicable : 'n/a'));",
+              "console.log('S4 possible_fallback=' + /couldn't verify that specific detail|latest verified .* is /i.test(String(b.reply)));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{access_token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"patient_profile_id\": \"{{multiple_report_profile_id}}\",\n  \"message\": \"How has my LDL changed over time?\",\n  \"history\": [],\n  \"poc\": true\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/chat/report-assistant",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "chat", "report-assistant"]
+        }
+      }
+    },
+    {
+      "name": "S5 — I am worried about my father's cholesterol.",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "console.log('S5 status=' + pm.response.code + ' time_ms=' + pm.response.responseTime);",
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "const b = pm.response.json();",
+              "pm.test('Valid fields', () => { pm.expect(b.reply).to.be.a('string').and.not.empty; pm.expect(b.is_out_of_scope).to.eql(false); pm.expect(b.is_urgent).to.eql(false); pm.expect(b.suggested_questions.length).to.be.at.most(3); });",
+              "console.log('S5 suggestions=' + JSON.stringify(b.suggested_questions));",
+              "console.log('S5 chart_present=' + Boolean(b.chart) + ' possible_fallback=' + /couldn't verify that specific detail|latest verified .* is /i.test(String(b.reply)));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{access_token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"patient_profile_id\": \"{{caregiver_profile_id}}\",\n  \"message\": \"I am worried about my father's cholesterol.\",\n  \"history\": [],\n  \"poc\": true\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/v1/chat/report-assistant",
+          "host": ["{{base_url}}"],
+          "path": ["api", "v1", "chat", "report-assistant"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Virtual environments
+.venv/
+venv/
+env/
+stark/
+engine/.venv/
+
+# Python / tool caches & compiled bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# IDE & OS artifacts
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Elder Care private data, uploads, logs, backups, local binaries & dumps
+private_uploads/
+local_models/
+diagnostics/
+llm_context_only.json
+New folder/
+Redis-x64-*/
+engine/data/output/
+engine/data/output_fresh/
+*.rdb
+*.dump
+*.bak
+*.log
+*.zip

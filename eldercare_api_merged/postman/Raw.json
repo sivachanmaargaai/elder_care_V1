@@ -1,0 +1,1989 @@
+{
+    "schema_version": "1.0",
+    "analysis_status": "completed",
+    "analysis_mode": "synthetic_poc",
+    "is_synthetic": true,
+    "patient_context": {
+        "patient_profile_id": "48b8e285-c200-4f6b-8585-600851da66e5",
+        "age_years": 65,
+        "sex": "male",
+        "demographic_resolution": {
+            "date_of_birth": "1961-06-15",
+            "age_years": 65,
+            "sex": "male",
+            "resolution_status": "consistent",
+            "conflicting_fields": [],
+            "fields": {
+                "date_of_birth": {
+                    "resolved": "1961-06-15",
+                    "status": "consistent",
+                    "profile_value": "1961-06-15",
+                    "report_consensus": null,
+                    "candidate": "1961-06-15",
+                    "supporting_reports": 1,
+                    "valid_observations": 1,
+                    "agreement_percentage": 100,
+                    "observations": [
+                        {
+                            "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                            "value": "1961-06-15",
+                            "date": "2026-10-05"
+                        }
+                    ]
+                },
+                "sex": {
+                    "resolved": "male",
+                    "status": "consistent",
+                    "profile_value": "male",
+                    "report_consensus": null,
+                    "candidate": "male",
+                    "supporting_reports": 1,
+                    "valid_observations": 1,
+                    "agreement_percentage": 100,
+                    "observations": [
+                        {
+                            "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                            "value": "male",
+                            "date": "2026-10-05"
+                        }
+                    ]
+                },
+                "age_years": {
+                    "resolved": 65,
+                    "status": "calculated_from_birth_date",
+                    "profile_value": 65,
+                    "report_consensus": null,
+                    "candidate": 65,
+                    "supporting_reports": 1,
+                    "valid_observations": 1,
+                    "agreement_percentage": 100,
+                    "observations": [
+                        {
+                            "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                            "value": 65,
+                            "date": "2026-10-05"
+                        }
+                    ],
+                    "compatible_birth_interval": null
+                }
+            },
+            "supporting_reports": 1,
+            "agreement_percentage": 100
+        }
+    },
+    "analysis_context": {
+        "analysis_type": "lipid_profile",
+        "as_of_date": "2026-12-23",
+        "start_date": "2026-10-05",
+        "end_date": "2026-10-05",
+        "latest_report_date": "2026-10-05",
+        "latest_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+        "duration_days": 0,
+        "total_reports": 1,
+        "unique_reports": 1,
+        "eligible_reports": 1,
+        "reports_analyzed": 1,
+        "reports_analyzed_for_poc": 1,
+        "total_observations": 7,
+        "eligible_observations": 7,
+        "observations_analyzed_for_poc": 7,
+        "rule_version": "1.0"
+    },
+    "parameter_analysis": [
+        {
+            "parameter": "total_cholesterol",
+            "display_name": "Total Cholesterol",
+            "description": "Total amount of cholesterol carried in blood lipoproteins.",
+            "unit": "mg/dL",
+            "availability_status": "available",
+            "total_readings": 1,
+            "historical_readings": [
+                {
+                    "source_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                    "extraction_id": "7754b418-a4bb-4b7e-ace8-02b51ed4d71f",
+                    "file_name": "lipid_profile_sample_6_complete.pdf",
+                    "date": "2026-10-05",
+                    "date_basis": "sample_collection_date",
+                    "report_date": "2026-10-05",
+                    "sample_collection_date": "2026-10-05",
+                    "test_date": "2026-10-05",
+                    "sample_collection_time": "08:20:00+00:00",
+                    "value": 252,
+                    "unit": "mg/dL",
+                    "age_at_collection": 65,
+                    "laboratory_name": "Lab E - Sample Medical Laboratory",
+                    "method": "Enzymatic colorimetric",
+                    "result_origin": "reported_value",
+                    "warnings": [],
+                    "classification": "High",
+                    "classification_status": "classified_for_poc",
+                    "configured_reference_range": ">=240 mg/dL",
+                    "configured_desirable_range": "<200 mg/dL",
+                    "reference_source_id": "MAYO_LPSC1",
+                    "rule_id": "total_cholesterol:High",
+                    "rule_version": "1.0",
+                    "requires_attention": true,
+                    "attention_reason": "Outside the configured preferred category.",
+                    "applicability_reason": null,
+                    "rule_context": {
+                        "specimen": "serum"
+                    },
+                    "laboratory_reference_range": "<200",
+                    "laboratory_reference_ranges": [
+                        {
+                            "text": "<200",
+                            "comparator": "<",
+                            "low": null,
+                            "high": 200,
+                            "unit": "mg/dL"
+                        }
+                    ],
+                    "laboratory_reference_status": "reported_range_available",
+                    "reported_status": "high",
+                    "analysis_use": "synthetic_poc"
+                }
+            ],
+            "calculation_validation_status": "validated",
+            "first_reading": 252,
+            "previous_reading": null,
+            "latest_reading": 252,
+            "latest_reading_date": "2026-10-05",
+            "absolute_change": null,
+            "recent_absolute_change": null,
+            "overall_change_percent": null,
+            "recent_change_percent": null,
+            "duration_days": null,
+            "rate_per_day": null,
+            "rate_per_30_days": null,
+            "overall_direction": "Insufficient Data",
+            "trend_pattern": "Insufficient Data",
+            "regression_slope_per_day": null,
+            "r_squared": null,
+            "chronological_status": "insufficient_observations",
+            "descriptive_statistics": {
+                "minimum": 252,
+                "maximum": 252,
+                "mean": 252,
+                "median": 252,
+                "sample_standard_deviation": null
+            },
+            "supplied_observations": 1,
+            "excluded_observations": 0,
+            "classified_observations": 1,
+            "present_in_latest_report": true,
+            "current_reading": 252,
+            "current_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+            "current_classification": "High",
+            "classification_status": "classified_for_poc",
+            "configured_desirable_range": "<200 mg/dL",
+            "configured_reference_range": ">=240 mg/dL",
+            "laboratory_reference_range": "<200",
+            "laboratory_reference_status": "reported_range_available",
+            "requires_attention": true,
+            "attention_reason": "Outside the configured preferred category.",
+            "reference_source_id": "MAYO_LPSC1",
+            "direction_toward_preferred_range": "Decreasing",
+            "first_classification": "High",
+            "previous_classification": null,
+            "latest_available_classification": "High",
+            "classification_transition": null,
+            "recent_classification_transition": null,
+            "classification_transition_limitation": null,
+            "trend_interpretation": "Interpretation unavailable"
+        },
+        {
+            "parameter": "ldl_cholesterol",
+            "display_name": "LDL Cholesterol",
+            "description": "Cholesterol carried by low-density lipoproteins.",
+            "unit": "mg/dL",
+            "availability_status": "available",
+            "total_readings": 1,
+            "historical_readings": [
+                {
+                    "source_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                    "extraction_id": "7754b418-a4bb-4b7e-ace8-02b51ed4d71f",
+                    "file_name": "lipid_profile_sample_6_complete.pdf",
+                    "date": "2026-10-05",
+                    "date_basis": "sample_collection_date",
+                    "report_date": "2026-10-05",
+                    "sample_collection_date": "2026-10-05",
+                    "test_date": "2026-10-05",
+                    "sample_collection_time": "08:20:00+00:00",
+                    "value": 177,
+                    "unit": "mg/dL",
+                    "age_at_collection": 65,
+                    "laboratory_name": "Lab E - Sample Medical Laboratory",
+                    "method": "Direct homogeneous enzymatic assay",
+                    "result_origin": "reported_value",
+                    "warnings": [],
+                    "classification": "High",
+                    "classification_status": "classified_for_poc",
+                    "configured_reference_range": ">=160 and <190 mg/dL",
+                    "configured_desirable_range": "<100 mg/dL",
+                    "reference_source_id": "MAYO_LPSC1",
+                    "rule_id": "ldl_cholesterol:High",
+                    "rule_version": "1.0",
+                    "requires_attention": true,
+                    "attention_reason": "Outside the configured preferred category.",
+                    "applicability_reason": null,
+                    "rule_context": {
+                        "specimen": "serum"
+                    },
+                    "laboratory_reference_range": "<100",
+                    "laboratory_reference_ranges": [
+                        {
+                            "text": "<100",
+                            "comparator": "<",
+                            "low": null,
+                            "high": 100,
+                            "unit": "mg/dL"
+                        }
+                    ],
+                    "laboratory_reference_status": "reported_range_available",
+                    "reported_status": "high",
+                    "analysis_use": "synthetic_poc"
+                }
+            ],
+            "calculation_validation_status": "validated",
+            "first_reading": 177,
+            "previous_reading": null,
+            "latest_reading": 177,
+            "latest_reading_date": "2026-10-05",
+            "absolute_change": null,
+            "recent_absolute_change": null,
+            "overall_change_percent": null,
+            "recent_change_percent": null,
+            "duration_days": null,
+            "rate_per_day": null,
+            "rate_per_30_days": null,
+            "overall_direction": "Insufficient Data",
+            "trend_pattern": "Insufficient Data",
+            "regression_slope_per_day": null,
+            "r_squared": null,
+            "chronological_status": "insufficient_observations",
+            "descriptive_statistics": {
+                "minimum": 177,
+                "maximum": 177,
+                "mean": 177,
+                "median": 177,
+                "sample_standard_deviation": null
+            },
+            "supplied_observations": 1,
+            "excluded_observations": 0,
+            "classified_observations": 1,
+            "present_in_latest_report": true,
+            "current_reading": 177,
+            "current_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+            "current_classification": "High",
+            "classification_status": "classified_for_poc",
+            "configured_desirable_range": "<100 mg/dL",
+            "configured_reference_range": ">=160 and <190 mg/dL",
+            "laboratory_reference_range": "<100",
+            "laboratory_reference_status": "reported_range_available",
+            "requires_attention": true,
+            "attention_reason": "Outside the configured preferred category.",
+            "reference_source_id": "MAYO_LPSC1",
+            "direction_toward_preferred_range": "Decreasing",
+            "first_classification": "High",
+            "previous_classification": null,
+            "latest_available_classification": "High",
+            "classification_transition": null,
+            "recent_classification_transition": null,
+            "classification_transition_limitation": null,
+            "trend_interpretation": "Interpretation unavailable"
+        },
+        {
+            "parameter": "hdl_cholesterol",
+            "display_name": "HDL Cholesterol",
+            "description": "Cholesterol carried by high-density lipoproteins.",
+            "unit": "mg/dL",
+            "availability_status": "available",
+            "total_readings": 1,
+            "historical_readings": [
+                {
+                    "source_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                    "extraction_id": "7754b418-a4bb-4b7e-ace8-02b51ed4d71f",
+                    "file_name": "lipid_profile_sample_6_complete.pdf",
+                    "date": "2026-10-05",
+                    "date_basis": "sample_collection_date",
+                    "report_date": "2026-10-05",
+                    "sample_collection_date": "2026-10-05",
+                    "test_date": "2026-10-05",
+                    "sample_collection_time": "08:20:00+00:00",
+                    "value": 36,
+                    "unit": "mg/dL",
+                    "age_at_collection": 65,
+                    "laboratory_name": "Lab E - Sample Medical Laboratory",
+                    "method": "Direct homogeneous enzymatic assay",
+                    "result_origin": "reported_value",
+                    "warnings": [],
+                    "classification": "Low",
+                    "classification_status": "classified_for_poc",
+                    "configured_reference_range": "<40 mg/dL",
+                    "configured_desirable_range": ">=40 mg/dL",
+                    "reference_source_id": "MAYO_LPSC1",
+                    "rule_id": "hdl_cholesterol:Low",
+                    "rule_version": "1.0",
+                    "requires_attention": true,
+                    "attention_reason": "Outside the configured preferred category.",
+                    "applicability_reason": null,
+                    "rule_context": {
+                        "sex": "male",
+                        "specimen": "serum"
+                    },
+                    "laboratory_reference_range": ">=40",
+                    "laboratory_reference_ranges": [
+                        {
+                            "text": ">=40",
+                            "comparator": ">=",
+                            "low": 40,
+                            "high": null,
+                            "unit": "mg/dL"
+                        }
+                    ],
+                    "laboratory_reference_status": "reported_range_available",
+                    "reported_status": "low",
+                    "analysis_use": "synthetic_poc"
+                }
+            ],
+            "calculation_validation_status": "validated",
+            "first_reading": 36,
+            "previous_reading": null,
+            "latest_reading": 36,
+            "latest_reading_date": "2026-10-05",
+            "absolute_change": null,
+            "recent_absolute_change": null,
+            "overall_change_percent": null,
+            "recent_change_percent": null,
+            "duration_days": null,
+            "rate_per_day": null,
+            "rate_per_30_days": null,
+            "overall_direction": "Insufficient Data",
+            "trend_pattern": "Insufficient Data",
+            "regression_slope_per_day": null,
+            "r_squared": null,
+            "chronological_status": "insufficient_observations",
+            "descriptive_statistics": {
+                "minimum": 36,
+                "maximum": 36,
+                "mean": 36,
+                "median": 36,
+                "sample_standard_deviation": null
+            },
+            "supplied_observations": 1,
+            "excluded_observations": 0,
+            "classified_observations": 1,
+            "present_in_latest_report": true,
+            "current_reading": 36,
+            "current_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+            "current_classification": "Low",
+            "classification_status": "classified_for_poc",
+            "configured_desirable_range": ">=40 mg/dL",
+            "configured_reference_range": "<40 mg/dL",
+            "laboratory_reference_range": ">=40",
+            "laboratory_reference_status": "reported_range_available",
+            "requires_attention": true,
+            "attention_reason": "Outside the configured preferred category.",
+            "reference_source_id": "MAYO_LPSC1",
+            "direction_toward_preferred_range": "Increasing",
+            "first_classification": "Low",
+            "previous_classification": null,
+            "latest_available_classification": "Low",
+            "classification_transition": null,
+            "recent_classification_transition": null,
+            "classification_transition_limitation": null,
+            "trend_interpretation": "Interpretation unavailable"
+        },
+        {
+            "parameter": "triglycerides",
+            "display_name": "Triglycerides",
+            "description": "Concentration of triglycerides in the specimen.",
+            "unit": "mg/dL",
+            "availability_status": "available",
+            "total_readings": 1,
+            "historical_readings": [
+                {
+                    "source_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                    "extraction_id": "7754b418-a4bb-4b7e-ace8-02b51ed4d71f",
+                    "file_name": "lipid_profile_sample_6_complete.pdf",
+                    "date": "2026-10-05",
+                    "date_basis": "sample_collection_date",
+                    "report_date": "2026-10-05",
+                    "sample_collection_date": "2026-10-05",
+                    "test_date": "2026-10-05",
+                    "sample_collection_time": "08:20:00+00:00",
+                    "value": 210,
+                    "unit": "mg/dL",
+                    "age_at_collection": 65,
+                    "laboratory_name": "Lab E - Sample Medical Laboratory",
+                    "method": "Enzymatic colorimetric",
+                    "result_origin": "reported_value",
+                    "warnings": [],
+                    "classification": "High",
+                    "classification_status": "classified_for_poc",
+                    "configured_reference_range": ">=200 and <500 mg/dL",
+                    "configured_desirable_range": "<150 mg/dL",
+                    "reference_source_id": "MAYO_LPSC1",
+                    "rule_id": "triglycerides:High",
+                    "rule_version": "1.0",
+                    "requires_attention": true,
+                    "attention_reason": "Outside the configured preferred category.",
+                    "applicability_reason": null,
+                    "rule_context": {
+                        "specimen": "serum",
+                        "fasting_status": "fasting"
+                    },
+                    "laboratory_reference_range": "<150",
+                    "laboratory_reference_ranges": [
+                        {
+                            "text": "<150",
+                            "comparator": "<",
+                            "low": null,
+                            "high": 150,
+                            "unit": "mg/dL"
+                        }
+                    ],
+                    "laboratory_reference_status": "reported_range_available",
+                    "reported_status": "high",
+                    "analysis_use": "synthetic_poc"
+                }
+            ],
+            "calculation_validation_status": "validated",
+            "first_reading": 210,
+            "previous_reading": null,
+            "latest_reading": 210,
+            "latest_reading_date": "2026-10-05",
+            "absolute_change": null,
+            "recent_absolute_change": null,
+            "overall_change_percent": null,
+            "recent_change_percent": null,
+            "duration_days": null,
+            "rate_per_day": null,
+            "rate_per_30_days": null,
+            "overall_direction": "Insufficient Data",
+            "trend_pattern": "Insufficient Data",
+            "regression_slope_per_day": null,
+            "r_squared": null,
+            "chronological_status": "insufficient_observations",
+            "descriptive_statistics": {
+                "minimum": 210,
+                "maximum": 210,
+                "mean": 210,
+                "median": 210,
+                "sample_standard_deviation": null
+            },
+            "supplied_observations": 1,
+            "excluded_observations": 0,
+            "classified_observations": 1,
+            "present_in_latest_report": true,
+            "current_reading": 210,
+            "current_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+            "current_classification": "High",
+            "classification_status": "classified_for_poc",
+            "configured_desirable_range": "<150 mg/dL",
+            "configured_reference_range": ">=200 and <500 mg/dL",
+            "laboratory_reference_range": "<150",
+            "laboratory_reference_status": "reported_range_available",
+            "requires_attention": true,
+            "attention_reason": "Outside the configured preferred category.",
+            "reference_source_id": "MAYO_LPSC1",
+            "direction_toward_preferred_range": "Decreasing",
+            "first_classification": "High",
+            "previous_classification": null,
+            "latest_available_classification": "High",
+            "classification_transition": null,
+            "recent_classification_transition": null,
+            "classification_transition_limitation": null,
+            "trend_interpretation": "Interpretation unavailable"
+        },
+        {
+            "parameter": "non_hdl_cholesterol",
+            "display_name": "Non-HDL Cholesterol",
+            "description": "Total cholesterol minus HDL cholesterol.",
+            "unit": "mg/dL",
+            "availability_status": "available",
+            "total_readings": 1,
+            "historical_readings": [
+                {
+                    "source_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                    "extraction_id": "7754b418-a4bb-4b7e-ace8-02b51ed4d71f",
+                    "file_name": "lipid_profile_sample_6_complete.pdf",
+                    "date": "2026-10-05",
+                    "date_basis": "sample_collection_date",
+                    "report_date": "2026-10-05",
+                    "sample_collection_date": "2026-10-05",
+                    "test_date": "2026-10-05",
+                    "sample_collection_time": "08:20:00+00:00",
+                    "value": 216,
+                    "unit": "mg/dL",
+                    "age_at_collection": 65,
+                    "laboratory_name": "Lab E - Sample Medical Laboratory",
+                    "method": "Calculation: TC minus HDL",
+                    "result_origin": "reported_calculation",
+                    "warnings": [],
+                    "classification": "High",
+                    "classification_status": "classified_for_poc",
+                    "configured_reference_range": ">=190 and <220 mg/dL",
+                    "configured_desirable_range": "<130 mg/dL",
+                    "reference_source_id": "MAYO_LPSC1",
+                    "rule_id": "non_hdl_cholesterol:High",
+                    "rule_version": "1.0",
+                    "requires_attention": true,
+                    "attention_reason": "Outside the configured preferred category.",
+                    "applicability_reason": null,
+                    "rule_context": {
+                        "specimen": "serum"
+                    },
+                    "laboratory_reference_range": "<130",
+                    "laboratory_reference_ranges": [
+                        {
+                            "text": "<130",
+                            "comparator": "<",
+                            "low": null,
+                            "high": 130,
+                            "unit": "mg/dL"
+                        }
+                    ],
+                    "laboratory_reference_status": "reported_range_available",
+                    "reported_status": "high",
+                    "analysis_use": "synthetic_poc"
+                }
+            ],
+            "calculation_validation_status": "validated",
+            "first_reading": 216,
+            "previous_reading": null,
+            "latest_reading": 216,
+            "latest_reading_date": "2026-10-05",
+            "absolute_change": null,
+            "recent_absolute_change": null,
+            "overall_change_percent": null,
+            "recent_change_percent": null,
+            "duration_days": null,
+            "rate_per_day": null,
+            "rate_per_30_days": null,
+            "overall_direction": "Insufficient Data",
+            "trend_pattern": "Insufficient Data",
+            "regression_slope_per_day": null,
+            "r_squared": null,
+            "chronological_status": "insufficient_observations",
+            "descriptive_statistics": {
+                "minimum": 216,
+                "maximum": 216,
+                "mean": 216,
+                "median": 216,
+                "sample_standard_deviation": null
+            },
+            "supplied_observations": 1,
+            "excluded_observations": 0,
+            "classified_observations": 1,
+            "present_in_latest_report": true,
+            "current_reading": 216,
+            "current_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+            "current_classification": "High",
+            "classification_status": "classified_for_poc",
+            "configured_desirable_range": "<130 mg/dL",
+            "configured_reference_range": ">=190 and <220 mg/dL",
+            "laboratory_reference_range": "<130",
+            "laboratory_reference_status": "reported_range_available",
+            "requires_attention": true,
+            "attention_reason": "Outside the configured preferred category.",
+            "reference_source_id": "MAYO_LPSC1",
+            "direction_toward_preferred_range": "Decreasing",
+            "first_classification": "High",
+            "previous_classification": null,
+            "latest_available_classification": "High",
+            "classification_transition": null,
+            "recent_classification_transition": null,
+            "classification_transition_limitation": null,
+            "trend_interpretation": "Interpretation unavailable"
+        },
+        {
+            "parameter": "total_cholesterol_hdl_ratio",
+            "display_name": "TC/HDL Ratio",
+            "description": "Dimensionless ratio of total cholesterol to HDL cholesterol.",
+            "unit": "Ratio",
+            "availability_status": "available",
+            "total_readings": 1,
+            "historical_readings": [
+                {
+                    "source_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                    "extraction_id": "7754b418-a4bb-4b7e-ace8-02b51ed4d71f",
+                    "file_name": "lipid_profile_sample_6_complete.pdf",
+                    "date": "2026-10-05",
+                    "date_basis": "sample_collection_date",
+                    "report_date": "2026-10-05",
+                    "sample_collection_date": "2026-10-05",
+                    "test_date": "2026-10-05",
+                    "sample_collection_time": "08:20:00+00:00",
+                    "value": 7,
+                    "unit": "Ratio",
+                    "age_at_collection": 65,
+                    "laboratory_name": "Lab E - Sample Medical Laboratory",
+                    "method": "Calculation: TC divided by HDL",
+                    "result_origin": "reported_calculation",
+                    "warnings": [],
+                    "classification": "Above Reference Range",
+                    "classification_status": "classified_for_poc",
+                    "configured_reference_range": ">=5 Ratio",
+                    "configured_desirable_range": "<5 Ratio",
+                    "reference_source_id": "QUEST_19543",
+                    "rule_id": "total_cholesterol_hdl_ratio:Above Reference Range",
+                    "rule_version": "1.0",
+                    "requires_attention": true,
+                    "attention_reason": "Outside the configured preferred category.",
+                    "applicability_reason": null,
+                    "rule_context": {
+                        "specimen": "serum"
+                    },
+                    "laboratory_reference_range": "<5.0",
+                    "laboratory_reference_ranges": [
+                        {
+                            "text": "<5.0",
+                            "comparator": "<",
+                            "low": null,
+                            "high": 5,
+                            "unit": "Ratio"
+                        }
+                    ],
+                    "laboratory_reference_status": "reported_range_available",
+                    "reported_status": "high",
+                    "analysis_use": "synthetic_poc"
+                }
+            ],
+            "calculation_validation_status": "validated",
+            "first_reading": 7,
+            "previous_reading": null,
+            "latest_reading": 7,
+            "latest_reading_date": "2026-10-05",
+            "absolute_change": null,
+            "recent_absolute_change": null,
+            "overall_change_percent": null,
+            "recent_change_percent": null,
+            "duration_days": null,
+            "rate_per_day": null,
+            "rate_per_30_days": null,
+            "overall_direction": "Insufficient Data",
+            "trend_pattern": "Insufficient Data",
+            "regression_slope_per_day": null,
+            "r_squared": null,
+            "chronological_status": "insufficient_observations",
+            "descriptive_statistics": {
+                "minimum": 7,
+                "maximum": 7,
+                "mean": 7,
+                "median": 7,
+                "sample_standard_deviation": null
+            },
+            "supplied_observations": 1,
+            "excluded_observations": 0,
+            "classified_observations": 1,
+            "present_in_latest_report": true,
+            "current_reading": 7,
+            "current_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+            "current_classification": "Above Reference Range",
+            "classification_status": "classified_for_poc",
+            "configured_desirable_range": "<5 Ratio",
+            "configured_reference_range": ">=5 Ratio",
+            "laboratory_reference_range": "<5.0",
+            "laboratory_reference_status": "reported_range_available",
+            "requires_attention": true,
+            "attention_reason": "Outside the configured preferred category.",
+            "reference_source_id": "QUEST_19543",
+            "direction_toward_preferred_range": "Decreasing",
+            "first_classification": "Above Reference Range",
+            "previous_classification": null,
+            "latest_available_classification": "Above Reference Range",
+            "classification_transition": null,
+            "recent_classification_transition": null,
+            "classification_transition_limitation": null,
+            "trend_interpretation": "Interpretation unavailable"
+        },
+        {
+            "parameter": "ldl_hdl_ratio",
+            "display_name": "LDL/HDL Ratio",
+            "description": "Dimensionless ratio of LDL cholesterol to HDL cholesterol.",
+            "unit": "Ratio",
+            "availability_status": "available",
+            "total_readings": 1,
+            "historical_readings": [
+                {
+                    "source_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                    "extraction_id": "7754b418-a4bb-4b7e-ace8-02b51ed4d71f",
+                    "file_name": "lipid_profile_sample_6_complete.pdf",
+                    "date": "2026-10-05",
+                    "date_basis": "sample_collection_date",
+                    "report_date": "2026-10-05",
+                    "sample_collection_date": "2026-10-05",
+                    "test_date": "2026-10-05",
+                    "sample_collection_time": "08:20:00+00:00",
+                    "value": 4.9,
+                    "unit": "Ratio",
+                    "age_at_collection": 65,
+                    "laboratory_name": "Lab E - Sample Medical Laboratory",
+                    "method": "Calculation: LDL divided by HDL",
+                    "result_origin": "reported_calculation",
+                    "warnings": [],
+                    "classification": "Average Risk",
+                    "classification_status": "classified_for_poc",
+                    "configured_reference_range": ">=2.29 and <=4.9 Ratio",
+                    "configured_desirable_range": "<2.28 Ratio",
+                    "reference_source_id": "QUEST_19543",
+                    "rule_id": "ldl_hdl_ratio:Average Risk",
+                    "rule_version": "1.0",
+                    "requires_attention": true,
+                    "attention_reason": "Outside the configured preferred category.",
+                    "applicability_reason": null,
+                    "rule_context": {
+                        "sex": "male",
+                        "specimen": "serum"
+                    },
+                    "laboratory_reference_range": "<2.28*",
+                    "laboratory_reference_ranges": [
+                        {
+                            "text": "<2.28*",
+                            "comparator": "<",
+                            "low": null,
+                            "high": 2.28,
+                            "unit": "Ratio"
+                        }
+                    ],
+                    "laboratory_reference_status": "reported_range_available",
+                    "reported_status": "high",
+                    "analysis_use": "synthetic_poc"
+                }
+            ],
+            "calculation_validation_status": "validated",
+            "first_reading": 4.9,
+            "previous_reading": null,
+            "latest_reading": 4.9,
+            "latest_reading_date": "2026-10-05",
+            "absolute_change": null,
+            "recent_absolute_change": null,
+            "overall_change_percent": null,
+            "recent_change_percent": null,
+            "duration_days": null,
+            "rate_per_day": null,
+            "rate_per_30_days": null,
+            "overall_direction": "Insufficient Data",
+            "trend_pattern": "Insufficient Data",
+            "regression_slope_per_day": null,
+            "r_squared": null,
+            "chronological_status": "insufficient_observations",
+            "descriptive_statistics": {
+                "minimum": 4.9,
+                "maximum": 4.9,
+                "mean": 4.9,
+                "median": 4.9,
+                "sample_standard_deviation": null
+            },
+            "supplied_observations": 1,
+            "excluded_observations": 0,
+            "classified_observations": 1,
+            "present_in_latest_report": true,
+            "current_reading": 4.9,
+            "current_report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+            "current_classification": "Average Risk",
+            "classification_status": "classified_for_poc",
+            "configured_desirable_range": "<2.28 Ratio",
+            "configured_reference_range": ">=2.29 and <=4.9 Ratio",
+            "laboratory_reference_range": "<2.28*",
+            "laboratory_reference_status": "reported_range_available",
+            "requires_attention": true,
+            "attention_reason": "Outside the configured preferred category.",
+            "reference_source_id": "QUEST_19543",
+            "direction_toward_preferred_range": "Decreasing",
+            "first_classification": "Average Risk",
+            "previous_classification": null,
+            "latest_available_classification": "Average Risk",
+            "classification_transition": null,
+            "recent_classification_transition": null,
+            "classification_transition_limitation": null,
+            "trend_interpretation": "Interpretation unavailable"
+        }
+    ],
+    "combined_abnormalities": {
+        "latest_report": [
+            {
+                "rule_id": "LIPID_COMBINED_001",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "total_cholesterol",
+                    "ldl_cholesterol"
+                ],
+                "participating_values": {
+                    "total_cholesterol": 252,
+                    "ldl_cholesterol": 177
+                },
+                "participating_classifications": {
+                    "total_cholesterol": "High",
+                    "ldl_cholesterol": "High"
+                },
+                "evaluation_status": "matched",
+                "finding": "Total cholesterol and LDL cholesterol are high."
+            },
+            {
+                "rule_id": "LIPID_COMBINED_002",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "ldl_cholesterol",
+                    "triglycerides"
+                ],
+                "participating_values": {
+                    "ldl_cholesterol": 177,
+                    "triglycerides": 210
+                },
+                "participating_classifications": {
+                    "ldl_cholesterol": "High",
+                    "triglycerides": "High"
+                },
+                "evaluation_status": "matched",
+                "finding": "High LDL cholesterol co-occurs with elevated triglycerides."
+            },
+            {
+                "rule_id": "LIPID_COMBINED_003",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "hdl_cholesterol",
+                    "triglycerides"
+                ],
+                "participating_values": {
+                    "hdl_cholesterol": 36,
+                    "triglycerides": 210
+                },
+                "participating_classifications": {
+                    "hdl_cholesterol": "Low",
+                    "triglycerides": "High"
+                },
+                "evaluation_status": "matched",
+                "finding": "Low HDL cholesterol co-occurs with elevated triglycerides."
+            },
+            {
+                "rule_id": "LIPID_COMBINED_004",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "non_hdl_cholesterol",
+                    "total_cholesterol_hdl_ratio"
+                ],
+                "participating_values": {
+                    "non_hdl_cholesterol": 216,
+                    "total_cholesterol_hdl_ratio": 7
+                },
+                "participating_classifications": {
+                    "non_hdl_cholesterol": "High",
+                    "total_cholesterol_hdl_ratio": "Above Reference Range"
+                },
+                "evaluation_status": "matched",
+                "finding": "High non-HDL cholesterol co-occurs with an elevated TC/HDL ratio."
+            },
+            {
+                "rule_id": "LIPID_COMBINED_005",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "ldl_cholesterol",
+                    "non_hdl_cholesterol"
+                ],
+                "participating_values": {
+                    "ldl_cholesterol": 177,
+                    "non_hdl_cholesterol": 216
+                },
+                "participating_classifications": {
+                    "ldl_cholesterol": "High",
+                    "non_hdl_cholesterol": "High"
+                },
+                "evaluation_status": "matched",
+                "finding": "LDL and Non-HDL cholesterol remain above their configured desirable ranges."
+            }
+        ],
+        "historical_matched": [],
+        "evaluations": [
+            {
+                "rule_id": "LIPID_COMBINED_001",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "total_cholesterol",
+                    "ldl_cholesterol"
+                ],
+                "participating_values": {
+                    "total_cholesterol": 252,
+                    "ldl_cholesterol": 177
+                },
+                "participating_classifications": {
+                    "total_cholesterol": "High",
+                    "ldl_cholesterol": "High"
+                },
+                "evaluation_status": "matched",
+                "finding": "Total cholesterol and LDL cholesterol are high."
+            },
+            {
+                "rule_id": "LIPID_COMBINED_002",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "ldl_cholesterol",
+                    "triglycerides"
+                ],
+                "participating_values": {
+                    "ldl_cholesterol": 177,
+                    "triglycerides": 210
+                },
+                "participating_classifications": {
+                    "ldl_cholesterol": "High",
+                    "triglycerides": "High"
+                },
+                "evaluation_status": "matched",
+                "finding": "High LDL cholesterol co-occurs with elevated triglycerides."
+            },
+            {
+                "rule_id": "LIPID_COMBINED_003",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "hdl_cholesterol",
+                    "triglycerides"
+                ],
+                "participating_values": {
+                    "hdl_cholesterol": 36,
+                    "triglycerides": 210
+                },
+                "participating_classifications": {
+                    "hdl_cholesterol": "Low",
+                    "triglycerides": "High"
+                },
+                "evaluation_status": "matched",
+                "finding": "Low HDL cholesterol co-occurs with elevated triglycerides."
+            },
+            {
+                "rule_id": "LIPID_COMBINED_004",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "non_hdl_cholesterol",
+                    "total_cholesterol_hdl_ratio"
+                ],
+                "participating_values": {
+                    "non_hdl_cholesterol": 216,
+                    "total_cholesterol_hdl_ratio": 7
+                },
+                "participating_classifications": {
+                    "non_hdl_cholesterol": "High",
+                    "total_cholesterol_hdl_ratio": "Above Reference Range"
+                },
+                "evaluation_status": "matched",
+                "finding": "High non-HDL cholesterol co-occurs with an elevated TC/HDL ratio."
+            },
+            {
+                "rule_id": "LIPID_COMBINED_005",
+                "report_id": "be642a4e-06be-4769-b963-1e41ee54652b",
+                "date": "2026-10-05",
+                "participating_parameters": [
+                    "ldl_cholesterol",
+                    "non_hdl_cholesterol"
+                ],
+                "participating_values": {
+                    "ldl_cholesterol": 177,
+                    "non_hdl_cholesterol": 216
+                },
+                "participating_classifications": {
+                    "ldl_cholesterol": "High",
+                    "non_hdl_cholesterol": "High"
+                },
+                "evaluation_status": "matched",
+                "finding": "LDL and Non-HDL cholesterol remain above their configured desirable ranges."
+            }
+        ]
+    },
+    "overall_summary": {
+        "total_parameters": 7,
+        "available_parameters": 7,
+        "classified_parameters": 7,
+        "within_desired_reference_count": 0,
+        "outside_desired_reference_count": 7,
+        "missing_parameter_count": 0,
+        "not_evaluable_parameter_count": 0,
+        "parameters_requiring_attention": [
+            "total_cholesterol",
+            "ldl_cholesterol",
+            "hdl_cholesterol",
+            "triglycerides",
+            "non_hdl_cholesterol",
+            "total_cholesterol_hdl_ratio",
+            "ldl_hdl_ratio"
+        ]
+    },
+    "reference_sources": [
+        {
+            "source_id": "MAYO_LPSC1",
+            "organization": "Mayo Clinic Laboratories",
+            "title": "Lipid Panel, Serum",
+            "test_identifier": "LPSC1",
+            "section": "Reference Values (pages 2–3)",
+            "url": "https://www.mayocliniclabs.com/api/sitecore/testcatalog/TestCatalogSetupPDF?testid=616696",
+            "parameters": [
+                "total_cholesterol",
+                "ldl_cholesterol",
+                "hdl_cholesterol",
+                "triglycerides",
+                "non_hdl_cholesterol"
+            ]
+        },
+        {
+            "source_id": "QUEST_19543",
+            "organization": "Quest Diagnostics",
+            "title": "Lipid Panel with Ratios",
+            "test_identifier": "19543",
+            "section": "Reference Range(s)",
+            "url": "https://testdirectory.questdiagnostics.com/test/test-detail/19543/lipid-panel-with-ratios?cc=MASTER&p=r",
+            "alternate_url": "https://testdirectory.questdiagnostics.com/test/test-detail/19543/?cc=TMP",
+            "parameters": [
+                "total_cholesterol_hdl_ratio",
+                "ldl_hdl_ratio"
+            ]
+        }
+    ],
+    "data_quality": {
+        "upstream_analysis_status": "blocked",
+        "upstream_approved_parameters": 0,
+        "upstream_quality": {
+            "status": "blocked",
+            "clinical_analysis_allowed": false,
+            "analysis_ready_reports": 0,
+            "technically_valid_parameters": 42,
+            "approved_parameters": 0,
+            "blocking_issues": [
+                "clinical_authorization_not_implemented",
+                "patient_identity_not_verified",
+                "report_date_not_verified",
+                "report_source_not_verified",
+                "report_verification_not_current",
+                "standardization_approval_pending",
+                "synthetic_report_not_for_clinical_use"
+            ],
+            "warnings": [
+                "laboratory_reference_ranges_not_verified",
+                "reference_range_unit_unknown"
+            ],
+            "requires_manual_review": true,
+            "total_parameters": 42
+        },
+        "clinical_verification_status": "not_performed",
+        "clinical_analysis_allowed": false,
+        "missing_parameters": [],
+        "warnings": [
+            "Declared technically_valid_parameters differs from the observed count (7).",
+            "Declared total_parameters differs from the observed count (7).",
+            "Synthetic software testing only. Upstream approvals and verification states are preserved."
+        ],
+        "input_errors": [],
+        "missing_reference_range_units": 0,
+        "unsupported_parameters": [],
+        "limitations": [
+            "Synthetic data intended for software testing only.",
+            "Configured reference categories are general laboratory references.",
+            "LDL/HDL ratio categories describe this ratio only.",
+            "Combined findings describe co-occurring laboratory observations.",
+            "Trend tolerance describes engineering precision.",
+            "Some chronological comparisons require a usable date and distinguishable observations."
+        ],
+        "calculation_validation_status": "validated",
+        "analytical_validation_status": "validated_for_poc",
+        "verification_errors": []
+    },
+    "llm_context": {
+        "purpose": "future_patient_friendly_summary_testing",
+        "is_synthetic": true,
+        "ready_for_synthetic_llm_test": true,
+        "ready_for_patient_facing_llm": false,
+        "instructions": [
+            "Use the supplied verified analytical findings.",
+            "Explain parameter descriptions in simple language.",
+            "Distinguish historical observations from the current collection.",
+            "Preserve unavailable values and describe relevant limitations.",
+            "Keep the configured ratio categories in their laboratory context.",
+            "Avoid new medical inferences, diagnoses, or medication recommendations."
+        ],
+        "warnings": [
+            "Declared technically_valid_parameters differs from the observed count (7).",
+            "Declared total_parameters differs from the observed count (7).",
+            "Synthetic software testing only. Upstream approvals and verification states are preserved."
+        ],
+        "limitations": [
+            "Synthetic data intended for software testing only.",
+            "Configured reference categories are general laboratory references.",
+            "LDL/HDL ratio categories describe this ratio only.",
+            "Combined findings describe co-occurring laboratory observations.",
+            "Trend tolerance describes engineering precision.",
+            "Some chronological comparisons require a usable date and distinguishable observations."
+        ],
+        "patient_context": {
+            "age_years": 65,
+            "sex": "male",
+            "demographic_resolution": {
+                "status": "consistent",
+                "conflicting_fields": [],
+                "fields": {
+                    "date_of_birth": {
+                        "status": "consistent",
+                        "supporting_reports": 1,
+                        "valid_observations": 1,
+                        "agreement_percentage": 100
+                    },
+                    "sex": {
+                        "status": "consistent",
+                        "supporting_reports": 1,
+                        "valid_observations": 1,
+                        "agreement_percentage": 100
+                    },
+                    "age_years": {
+                        "status": "calculated_from_birth_date",
+                        "supporting_reports": 1,
+                        "valid_observations": 1,
+                        "agreement_percentage": 100
+                    }
+                }
+            }
+        },
+        "analysis_period": {
+            "analysis_type": "lipid_profile",
+            "as_of_date": "2026-12-23",
+            "start_date": "2026-10-05",
+            "end_date": "2026-10-05",
+            "latest_report_date": "2026-10-05",
+            "duration_days": 0,
+            "total_reports": 1,
+            "unique_reports": 1,
+            "eligible_reports": 1,
+            "reports_analyzed": 1,
+            "reports_analyzed_for_poc": 1,
+            "total_observations": 7,
+            "eligible_observations": 7,
+            "observations_analyzed_for_poc": 7,
+            "rule_version": "1.0"
+        },
+        "parameter_analysis": [
+            {
+                "parameter": "total_cholesterol",
+                "display_name": "Total Cholesterol",
+                "description": "Total amount of cholesterol carried in blood lipoproteins.",
+                "unit": "mg/dL",
+                "availability_status": "available",
+                "total_readings": 1,
+                "first_reading": 252,
+                "previous_reading": null,
+                "latest_reading": 252,
+                "latest_reading_date": "2026-10-05",
+                "absolute_change": null,
+                "recent_absolute_change": null,
+                "overall_change_percent": null,
+                "recent_change_percent": null,
+                "duration_days": null,
+                "rate_per_day": null,
+                "rate_per_30_days": null,
+                "overall_direction": "Insufficient Data",
+                "trend_pattern": "Insufficient Data",
+                "regression_slope_per_day": null,
+                "r_squared": null,
+                "chronological_status": "insufficient_observations",
+                "descriptive_statistics": {
+                    "minimum": 252,
+                    "maximum": 252,
+                    "mean": 252,
+                    "median": 252,
+                    "sample_standard_deviation": null
+                },
+                "supplied_observations": 1,
+                "excluded_observations": 0,
+                "classified_observations": 1,
+                "present_in_latest_report": true,
+                "current_reading": 252,
+                "current_classification": "High",
+                "classification_status": "classified_for_poc",
+                "configured_desirable_range": "<200 mg/dL",
+                "configured_reference_range": ">=240 mg/dL",
+                "laboratory_reference_range": "<200",
+                "laboratory_reference_status": "reported_range_available",
+                "requires_attention": true,
+                "attention_reason": "Outside the configured preferred category.",
+                "reference_source_id": "MAYO_LPSC1",
+                "direction_toward_preferred_range": "Decreasing",
+                "first_classification": "High",
+                "previous_classification": null,
+                "latest_available_classification": "High",
+                "classification_transition": null,
+                "recent_classification_transition": null,
+                "classification_transition_limitation": null,
+                "trend_interpretation": "Interpretation unavailable",
+                "historical_readings": [
+                    {
+                        "date": "2026-10-05",
+                        "date_basis": "sample_collection_date",
+                        "report_date": "2026-10-05",
+                        "sample_collection_date": "2026-10-05",
+                        "test_date": "2026-10-05",
+                        "sample_collection_time": "08:20:00+00:00",
+                        "value": 252,
+                        "unit": "mg/dL",
+                        "age_at_collection": 65,
+                        "result_origin": "reported_value",
+                        "warnings": [],
+                        "classification": "High",
+                        "classification_status": "classified_for_poc",
+                        "configured_reference_range": ">=240 mg/dL",
+                        "configured_desirable_range": "<200 mg/dL",
+                        "reference_source_id": "MAYO_LPSC1",
+                        "rule_id": "total_cholesterol:High",
+                        "rule_version": "1.0",
+                        "requires_attention": true,
+                        "attention_reason": "Outside the configured preferred category.",
+                        "applicability_reason": null,
+                        "rule_context": {
+                            "specimen": "serum"
+                        },
+                        "laboratory_reference_range": "<200",
+                        "laboratory_reference_ranges": [
+                            {
+                                "text": "<200",
+                                "comparator": "<",
+                                "low": null,
+                                "high": 200,
+                                "unit": "mg/dL"
+                            }
+                        ],
+                        "laboratory_reference_status": "reported_range_available",
+                        "reported_status": "high",
+                        "analysis_use": "synthetic_poc",
+                        "report_label": "Document 1"
+                    }
+                ],
+                "calculation_validation_status": "validated"
+            },
+            {
+                "parameter": "ldl_cholesterol",
+                "display_name": "LDL Cholesterol",
+                "description": "Cholesterol carried by low-density lipoproteins.",
+                "unit": "mg/dL",
+                "availability_status": "available",
+                "total_readings": 1,
+                "first_reading": 177,
+                "previous_reading": null,
+                "latest_reading": 177,
+                "latest_reading_date": "2026-10-05",
+                "absolute_change": null,
+                "recent_absolute_change": null,
+                "overall_change_percent": null,
+                "recent_change_percent": null,
+                "duration_days": null,
+                "rate_per_day": null,
+                "rate_per_30_days": null,
+                "overall_direction": "Insufficient Data",
+                "trend_pattern": "Insufficient Data",
+                "regression_slope_per_day": null,
+                "r_squared": null,
+                "chronological_status": "insufficient_observations",
+                "descriptive_statistics": {
+                    "minimum": 177,
+                    "maximum": 177,
+                    "mean": 177,
+                    "median": 177,
+                    "sample_standard_deviation": null
+                },
+                "supplied_observations": 1,
+                "excluded_observations": 0,
+                "classified_observations": 1,
+                "present_in_latest_report": true,
+                "current_reading": 177,
+                "current_classification": "High",
+                "classification_status": "classified_for_poc",
+                "configured_desirable_range": "<100 mg/dL",
+                "configured_reference_range": ">=160 and <190 mg/dL",
+                "laboratory_reference_range": "<100",
+                "laboratory_reference_status": "reported_range_available",
+                "requires_attention": true,
+                "attention_reason": "Outside the configured preferred category.",
+                "reference_source_id": "MAYO_LPSC1",
+                "direction_toward_preferred_range": "Decreasing",
+                "first_classification": "High",
+                "previous_classification": null,
+                "latest_available_classification": "High",
+                "classification_transition": null,
+                "recent_classification_transition": null,
+                "classification_transition_limitation": null,
+                "trend_interpretation": "Interpretation unavailable",
+                "historical_readings": [
+                    {
+                        "date": "2026-10-05",
+                        "date_basis": "sample_collection_date",
+                        "report_date": "2026-10-05",
+                        "sample_collection_date": "2026-10-05",
+                        "test_date": "2026-10-05",
+                        "sample_collection_time": "08:20:00+00:00",
+                        "value": 177,
+                        "unit": "mg/dL",
+                        "age_at_collection": 65,
+                        "result_origin": "reported_value",
+                        "warnings": [],
+                        "classification": "High",
+                        "classification_status": "classified_for_poc",
+                        "configured_reference_range": ">=160 and <190 mg/dL",
+                        "configured_desirable_range": "<100 mg/dL",
+                        "reference_source_id": "MAYO_LPSC1",
+                        "rule_id": "ldl_cholesterol:High",
+                        "rule_version": "1.0",
+                        "requires_attention": true,
+                        "attention_reason": "Outside the configured preferred category.",
+                        "applicability_reason": null,
+                        "rule_context": {
+                            "specimen": "serum"
+                        },
+                        "laboratory_reference_range": "<100",
+                        "laboratory_reference_ranges": [
+                            {
+                                "text": "<100",
+                                "comparator": "<",
+                                "low": null,
+                                "high": 100,
+                                "unit": "mg/dL"
+                            }
+                        ],
+                        "laboratory_reference_status": "reported_range_available",
+                        "reported_status": "high",
+                        "analysis_use": "synthetic_poc",
+                        "report_label": "Document 1"
+                    }
+                ],
+                "calculation_validation_status": "validated"
+            },
+            {
+                "parameter": "hdl_cholesterol",
+                "display_name": "HDL Cholesterol",
+                "description": "Cholesterol carried by high-density lipoproteins.",
+                "unit": "mg/dL",
+                "availability_status": "available",
+                "total_readings": 1,
+                "first_reading": 36,
+                "previous_reading": null,
+                "latest_reading": 36,
+                "latest_reading_date": "2026-10-05",
+                "absolute_change": null,
+                "recent_absolute_change": null,
+                "overall_change_percent": null,
+                "recent_change_percent": null,
+                "duration_days": null,
+                "rate_per_day": null,
+                "rate_per_30_days": null,
+                "overall_direction": "Insufficient Data",
+                "trend_pattern": "Insufficient Data",
+                "regression_slope_per_day": null,
+                "r_squared": null,
+                "chronological_status": "insufficient_observations",
+                "descriptive_statistics": {
+                    "minimum": 36,
+                    "maximum": 36,
+                    "mean": 36,
+                    "median": 36,
+                    "sample_standard_deviation": null
+                },
+                "supplied_observations": 1,
+                "excluded_observations": 0,
+                "classified_observations": 1,
+                "present_in_latest_report": true,
+                "current_reading": 36,
+                "current_classification": "Low",
+                "classification_status": "classified_for_poc",
+                "configured_desirable_range": ">=40 mg/dL",
+                "configured_reference_range": "<40 mg/dL",
+                "laboratory_reference_range": ">=40",
+                "laboratory_reference_status": "reported_range_available",
+                "requires_attention": true,
+                "attention_reason": "Outside the configured preferred category.",
+                "reference_source_id": "MAYO_LPSC1",
+                "direction_toward_preferred_range": "Increasing",
+                "first_classification": "Low",
+                "previous_classification": null,
+                "latest_available_classification": "Low",
+                "classification_transition": null,
+                "recent_classification_transition": null,
+                "classification_transition_limitation": null,
+                "trend_interpretation": "Interpretation unavailable",
+                "historical_readings": [
+                    {
+                        "date": "2026-10-05",
+                        "date_basis": "sample_collection_date",
+                        "report_date": "2026-10-05",
+                        "sample_collection_date": "2026-10-05",
+                        "test_date": "2026-10-05",
+                        "sample_collection_time": "08:20:00+00:00",
+                        "value": 36,
+                        "unit": "mg/dL",
+                        "age_at_collection": 65,
+                        "result_origin": "reported_value",
+                        "warnings": [],
+                        "classification": "Low",
+                        "classification_status": "classified_for_poc",
+                        "configured_reference_range": "<40 mg/dL",
+                        "configured_desirable_range": ">=40 mg/dL",
+                        "reference_source_id": "MAYO_LPSC1",
+                        "rule_id": "hdl_cholesterol:Low",
+                        "rule_version": "1.0",
+                        "requires_attention": true,
+                        "attention_reason": "Outside the configured preferred category.",
+                        "applicability_reason": null,
+                        "rule_context": {
+                            "sex": "male",
+                            "specimen": "serum"
+                        },
+                        "laboratory_reference_range": ">=40",
+                        "laboratory_reference_ranges": [
+                            {
+                                "text": ">=40",
+                                "comparator": ">=",
+                                "low": 40,
+                                "high": null,
+                                "unit": "mg/dL"
+                            }
+                        ],
+                        "laboratory_reference_status": "reported_range_available",
+                        "reported_status": "low",
+                        "analysis_use": "synthetic_poc",
+                        "report_label": "Document 1"
+                    }
+                ],
+                "calculation_validation_status": "validated"
+            },
+            {
+                "parameter": "triglycerides",
+                "display_name": "Triglycerides",
+                "description": "Concentration of triglycerides in the specimen.",
+                "unit": "mg/dL",
+                "availability_status": "available",
+                "total_readings": 1,
+                "first_reading": 210,
+                "previous_reading": null,
+                "latest_reading": 210,
+                "latest_reading_date": "2026-10-05",
+                "absolute_change": null,
+                "recent_absolute_change": null,
+                "overall_change_percent": null,
+                "recent_change_percent": null,
+                "duration_days": null,
+                "rate_per_day": null,
+                "rate_per_30_days": null,
+                "overall_direction": "Insufficient Data",
+                "trend_pattern": "Insufficient Data",
+                "regression_slope_per_day": null,
+                "r_squared": null,
+                "chronological_status": "insufficient_observations",
+                "descriptive_statistics": {
+                    "minimum": 210,
+                    "maximum": 210,
+                    "mean": 210,
+                    "median": 210,
+                    "sample_standard_deviation": null
+                },
+                "supplied_observations": 1,
+                "excluded_observations": 0,
+                "classified_observations": 1,
+                "present_in_latest_report": true,
+                "current_reading": 210,
+                "current_classification": "High",
+                "classification_status": "classified_for_poc",
+                "configured_desirable_range": "<150 mg/dL",
+                "configured_reference_range": ">=200 and <500 mg/dL",
+                "laboratory_reference_range": "<150",
+                "laboratory_reference_status": "reported_range_available",
+                "requires_attention": true,
+                "attention_reason": "Outside the configured preferred category.",
+                "reference_source_id": "MAYO_LPSC1",
+                "direction_toward_preferred_range": "Decreasing",
+                "first_classification": "High",
+                "previous_classification": null,
+                "latest_available_classification": "High",
+                "classification_transition": null,
+                "recent_classification_transition": null,
+                "classification_transition_limitation": null,
+                "trend_interpretation": "Interpretation unavailable",
+                "historical_readings": [
+                    {
+                        "date": "2026-10-05",
+                        "date_basis": "sample_collection_date",
+                        "report_date": "2026-10-05",
+                        "sample_collection_date": "2026-10-05",
+                        "test_date": "2026-10-05",
+                        "sample_collection_time": "08:20:00+00:00",
+                        "value": 210,
+                        "unit": "mg/dL",
+                        "age_at_collection": 65,
+                        "result_origin": "reported_value",
+                        "warnings": [],
+                        "classification": "High",
+                        "classification_status": "classified_for_poc",
+                        "configured_reference_range": ">=200 and <500 mg/dL",
+                        "configured_desirable_range": "<150 mg/dL",
+                        "reference_source_id": "MAYO_LPSC1",
+                        "rule_id": "triglycerides:High",
+                        "rule_version": "1.0",
+                        "requires_attention": true,
+                        "attention_reason": "Outside the configured preferred category.",
+                        "applicability_reason": null,
+                        "rule_context": {
+                            "specimen": "serum",
+                            "fasting_status": "fasting"
+                        },
+                        "laboratory_reference_range": "<150",
+                        "laboratory_reference_ranges": [
+                            {
+                                "text": "<150",
+                                "comparator": "<",
+                                "low": null,
+                                "high": 150,
+                                "unit": "mg/dL"
+                            }
+                        ],
+                        "laboratory_reference_status": "reported_range_available",
+                        "reported_status": "high",
+                        "analysis_use": "synthetic_poc",
+                        "report_label": "Document 1"
+                    }
+                ],
+                "calculation_validation_status": "validated"
+            },
+            {
+                "parameter": "non_hdl_cholesterol",
+                "display_name": "Non-HDL Cholesterol",
+                "description": "Total cholesterol minus HDL cholesterol.",
+                "unit": "mg/dL",
+                "availability_status": "available",
+                "total_readings": 1,
+                "first_reading": 216,
+                "previous_reading": null,
+                "latest_reading": 216,
+                "latest_reading_date": "2026-10-05",
+                "absolute_change": null,
+                "recent_absolute_change": null,
+                "overall_change_percent": null,
+                "recent_change_percent": null,
+                "duration_days": null,
+                "rate_per_day": null,
+                "rate_per_30_days": null,
+                "overall_direction": "Insufficient Data",
+                "trend_pattern": "Insufficient Data",
+                "regression_slope_per_day": null,
+                "r_squared": null,
+                "chronological_status": "insufficient_observations",
+                "descriptive_statistics": {
+                    "minimum": 216,
+                    "maximum": 216,
+                    "mean": 216,
+                    "median": 216,
+                    "sample_standard_deviation": null
+                },
+                "supplied_observations": 1,
+                "excluded_observations": 0,
+                "classified_observations": 1,
+                "present_in_latest_report": true,
+                "current_reading": 216,
+                "current_classification": "High",
+                "classification_status": "classified_for_poc",
+                "configured_desirable_range": "<130 mg/dL",
+                "configured_reference_range": ">=190 and <220 mg/dL",
+                "laboratory_reference_range": "<130",
+                "laboratory_reference_status": "reported_range_available",
+                "requires_attention": true,
+                "attention_reason": "Outside the configured preferred category.",
+                "reference_source_id": "MAYO_LPSC1",
+                "direction_toward_preferred_range": "Decreasing",
+                "first_classification": "High",
+                "previous_classification": null,
+                "latest_available_classification": "High",
+                "classification_transition": null,
+                "recent_classification_transition": null,
+                "classification_transition_limitation": null,
+                "trend_interpretation": "Interpretation unavailable",
+                "historical_readings": [
+                    {
+                        "date": "2026-10-05",
+                        "date_basis": "sample_collection_date",
+                        "report_date": "2026-10-05",
+                        "sample_collection_date": "2026-10-05",
+                        "test_date": "2026-10-05",
+                        "sample_collection_time": "08:20:00+00:00",
+                        "value": 216,
+                        "unit": "mg/dL",
+                        "age_at_collection": 65,
+                        "result_origin": "reported_calculation",
+                        "warnings": [],
+                        "classification": "High",
+                        "classification_status": "classified_for_poc",
+                        "configured_reference_range": ">=190 and <220 mg/dL",
+                        "configured_desirable_range": "<130 mg/dL",
+                        "reference_source_id": "MAYO_LPSC1",
+                        "rule_id": "non_hdl_cholesterol:High",
+                        "rule_version": "1.0",
+                        "requires_attention": true,
+                        "attention_reason": "Outside the configured preferred category.",
+                        "applicability_reason": null,
+                        "rule_context": {
+                            "specimen": "serum"
+                        },
+                        "laboratory_reference_range": "<130",
+                        "laboratory_reference_ranges": [
+                            {
+                                "text": "<130",
+                                "comparator": "<",
+                                "low": null,
+                                "high": 130,
+                                "unit": "mg/dL"
+                            }
+                        ],
+                        "laboratory_reference_status": "reported_range_available",
+                        "reported_status": "high",
+                        "analysis_use": "synthetic_poc",
+                        "report_label": "Document 1"
+                    }
+                ],
+                "calculation_validation_status": "validated"
+            },
+            {
+                "parameter": "total_cholesterol_hdl_ratio",
+                "display_name": "TC/HDL Ratio",
+                "description": "Dimensionless ratio of total cholesterol to HDL cholesterol.",
+                "unit": "Ratio",
+                "availability_status": "available",
+                "total_readings": 1,
+                "first_reading": 7,
+                "previous_reading": null,
+                "latest_reading": 7,
+                "latest_reading_date": "2026-10-05",
+                "absolute_change": null,
+                "recent_absolute_change": null,
+                "overall_change_percent": null,
+                "recent_change_percent": null,
+                "duration_days": null,
+                "rate_per_day": null,
+                "rate_per_30_days": null,
+                "overall_direction": "Insufficient Data",
+                "trend_pattern": "Insufficient Data",
+                "regression_slope_per_day": null,
+                "r_squared": null,
+                "chronological_status": "insufficient_observations",
+                "descriptive_statistics": {
+                    "minimum": 7,
+                    "maximum": 7,
+                    "mean": 7,
+                    "median": 7,
+                    "sample_standard_deviation": null
+                },
+                "supplied_observations": 1,
+                "excluded_observations": 0,
+                "classified_observations": 1,
+                "present_in_latest_report": true,
+                "current_reading": 7,
+                "current_classification": "Above Reference Range",
+                "classification_status": "classified_for_poc",
+                "configured_desirable_range": "<5 Ratio",
+                "configured_reference_range": ">=5 Ratio",
+                "laboratory_reference_range": "<5.0",
+                "laboratory_reference_status": "reported_range_available",
+                "requires_attention": true,
+                "attention_reason": "Outside the configured preferred category.",
+                "reference_source_id": "QUEST_19543",
+                "direction_toward_preferred_range": "Decreasing",
+                "first_classification": "Above Reference Range",
+                "previous_classification": null,
+                "latest_available_classification": "Above Reference Range",
+                "classification_transition": null,
+                "recent_classification_transition": null,
+                "classification_transition_limitation": null,
+                "trend_interpretation": "Interpretation unavailable",
+                "historical_readings": [
+                    {
+                        "date": "2026-10-05",
+                        "date_basis": "sample_collection_date",
+                        "report_date": "2026-10-05",
+                        "sample_collection_date": "2026-10-05",
+                        "test_date": "2026-10-05",
+                        "sample_collection_time": "08:20:00+00:00",
+                        "value": 7,
+                        "unit": "Ratio",
+                        "age_at_collection": 65,
+                        "result_origin": "reported_calculation",
+                        "warnings": [],
+                        "classification": "Above Reference Range",
+                        "classification_status": "classified_for_poc",
+                        "configured_reference_range": ">=5 Ratio",
+                        "configured_desirable_range": "<5 Ratio",
+                        "reference_source_id": "QUEST_19543",
+                        "rule_id": "total_cholesterol_hdl_ratio:Above Reference Range",
+                        "rule_version": "1.0",
+                        "requires_attention": true,
+                        "attention_reason": "Outside the configured preferred category.",
+                        "applicability_reason": null,
+                        "rule_context": {
+                            "specimen": "serum"
+                        },
+                        "laboratory_reference_range": "<5.0",
+                        "laboratory_reference_ranges": [
+                            {
+                                "text": "<5.0",
+                                "comparator": "<",
+                                "low": null,
+                                "high": 5,
+                                "unit": "Ratio"
+                            }
+                        ],
+                        "laboratory_reference_status": "reported_range_available",
+                        "reported_status": "high",
+                        "analysis_use": "synthetic_poc",
+                        "report_label": "Document 1"
+                    }
+                ],
+                "calculation_validation_status": "validated"
+            },
+            {
+                "parameter": "ldl_hdl_ratio",
+                "display_name": "LDL/HDL Ratio",
+                "description": "Dimensionless ratio of LDL cholesterol to HDL cholesterol.",
+                "unit": "Ratio",
+                "availability_status": "available",
+                "total_readings": 1,
+                "first_reading": 4.9,
+                "previous_reading": null,
+                "latest_reading": 4.9,
+                "latest_reading_date": "2026-10-05",
+                "absolute_change": null,
+                "recent_absolute_change": null,
+                "overall_change_percent": null,
+                "recent_change_percent": null,
+                "duration_days": null,
+                "rate_per_day": null,
+                "rate_per_30_days": null,
+                "overall_direction": "Insufficient Data",
+                "trend_pattern": "Insufficient Data",
+                "regression_slope_per_day": null,
+                "r_squared": null,
+                "chronological_status": "insufficient_observations",
+                "descriptive_statistics": {
+                    "minimum": 4.9,
+                    "maximum": 4.9,
+                    "mean": 4.9,
+                    "median": 4.9,
+                    "sample_standard_deviation": null
+                },
+                "supplied_observations": 1,
+                "excluded_observations": 0,
+                "classified_observations": 1,
+                "present_in_latest_report": true,
+                "current_reading": 4.9,
+                "current_classification": "Average Risk",
+                "classification_status": "classified_for_poc",
+                "configured_desirable_range": "<2.28 Ratio",
+                "configured_reference_range": ">=2.29 and <=4.9 Ratio",
+                "laboratory_reference_range": "<2.28*",
+                "laboratory_reference_status": "reported_range_available",
+                "requires_attention": true,
+                "attention_reason": "Outside the configured preferred category.",
+                "reference_source_id": "QUEST_19543",
+                "direction_toward_preferred_range": "Decreasing",
+                "first_classification": "Average Risk",
+                "previous_classification": null,
+                "latest_available_classification": "Average Risk",
+                "classification_transition": null,
+                "recent_classification_transition": null,
+                "classification_transition_limitation": null,
+                "trend_interpretation": "Interpretation unavailable",
+                "historical_readings": [
+                    {
+                        "date": "2026-10-05",
+                        "date_basis": "sample_collection_date",
+                        "report_date": "2026-10-05",
+                        "sample_collection_date": "2026-10-05",
+                        "test_date": "2026-10-05",
+                        "sample_collection_time": "08:20:00+00:00",
+                        "value": 4.9,
+                        "unit": "Ratio",
+                        "age_at_collection": 65,
+                        "result_origin": "reported_calculation",
+                        "warnings": [],
+                        "classification": "Average Risk",
+                        "classification_status": "classified_for_poc",
+                        "configured_reference_range": ">=2.29 and <=4.9 Ratio",
+                        "configured_desirable_range": "<2.28 Ratio",
+                        "reference_source_id": "QUEST_19543",
+                        "rule_id": "ldl_hdl_ratio:Average Risk",
+                        "rule_version": "1.0",
+                        "requires_attention": true,
+                        "attention_reason": "Outside the configured preferred category.",
+                        "applicability_reason": null,
+                        "rule_context": {
+                            "sex": "male",
+                            "specimen": "serum"
+                        },
+                        "laboratory_reference_range": "<2.28*",
+                        "laboratory_reference_ranges": [
+                            {
+                                "text": "<2.28*",
+                                "comparator": "<",
+                                "low": null,
+                                "high": 2.28,
+                                "unit": "Ratio"
+                            }
+                        ],
+                        "laboratory_reference_status": "reported_range_available",
+                        "reported_status": "high",
+                        "analysis_use": "synthetic_poc",
+                        "report_label": "Document 1"
+                    }
+                ],
+                "calculation_validation_status": "validated"
+            }
+        ],
+        "overall_summary": {
+            "total_parameters": 7,
+            "available_parameters": 7,
+            "classified_parameters": 7,
+            "within_desired_reference_count": 0,
+            "outside_desired_reference_count": 7,
+            "missing_parameter_count": 0,
+            "not_evaluable_parameter_count": 0,
+            "parameters_requiring_attention": [
+                "total_cholesterol",
+                "ldl_cholesterol",
+                "hdl_cholesterol",
+                "triglycerides",
+                "non_hdl_cholesterol",
+                "total_cholesterol_hdl_ratio",
+                "ldl_hdl_ratio"
+            ]
+        },
+        "combined_abnormalities": {
+            "latest_report": [
+                {
+                    "rule_id": "LIPID_COMBINED_001",
+                    "date": "2026-10-05",
+                    "participating_parameters": [
+                        "total_cholesterol",
+                        "ldl_cholesterol"
+                    ],
+                    "participating_values": {
+                        "total_cholesterol": 252,
+                        "ldl_cholesterol": 177
+                    },
+                    "participating_classifications": {
+                        "total_cholesterol": "High",
+                        "ldl_cholesterol": "High"
+                    },
+                    "evaluation_status": "matched",
+                    "finding": "Total cholesterol and LDL cholesterol are high."
+                },
+                {
+                    "rule_id": "LIPID_COMBINED_002",
+                    "date": "2026-10-05",
+                    "participating_parameters": [
+                        "ldl_cholesterol",
+                        "triglycerides"
+                    ],
+                    "participating_values": {
+                        "ldl_cholesterol": 177,
+                        "triglycerides": 210
+                    },
+                    "participating_classifications": {
+                        "ldl_cholesterol": "High",
+                        "triglycerides": "High"
+                    },
+                    "evaluation_status": "matched",
+                    "finding": "High LDL cholesterol co-occurs with elevated triglycerides."
+                },
+                {
+                    "rule_id": "LIPID_COMBINED_003",
+                    "date": "2026-10-05",
+                    "participating_parameters": [
+                        "hdl_cholesterol",
+                        "triglycerides"
+                    ],
+                    "participating_values": {
+                        "hdl_cholesterol": 36,
+                        "triglycerides": 210
+                    },
+                    "participating_classifications": {
+                        "hdl_cholesterol": "Low",
+                        "triglycerides": "High"
+                    },
+                    "evaluation_status": "matched",
+                    "finding": "Low HDL cholesterol co-occurs with elevated triglycerides."
+                },
+                {
+                    "rule_id": "LIPID_COMBINED_004",
+                    "date": "2026-10-05",
+                    "participating_parameters": [
+                        "non_hdl_cholesterol",
+                        "total_cholesterol_hdl_ratio"
+                    ],
+                    "participating_values": {
+                        "non_hdl_cholesterol": 216,
+                        "total_cholesterol_hdl_ratio": 7
+                    },
+                    "participating_classifications": {
+                        "non_hdl_cholesterol": "High",
+                        "total_cholesterol_hdl_ratio": "Above Reference Range"
+                    },
+                    "evaluation_status": "matched",
+                    "finding": "High non-HDL cholesterol co-occurs with an elevated TC/HDL ratio."
+                },
+                {
+                    "rule_id": "LIPID_COMBINED_005",
+                    "date": "2026-10-05",
+                    "participating_parameters": [
+                        "ldl_cholesterol",
+                        "non_hdl_cholesterol"
+                    ],
+                    "participating_values": {
+                        "ldl_cholesterol": 177,
+                        "non_hdl_cholesterol": 216
+                    },
+                    "participating_classifications": {
+                        "ldl_cholesterol": "High",
+                        "non_hdl_cholesterol": "High"
+                    },
+                    "evaluation_status": "matched",
+                    "finding": "LDL and Non-HDL cholesterol remain above their configured desirable ranges."
+                }
+            ],
+            "historical_matched": []
+        },
+        "reference_sources": [
+            {
+                "source_id": "MAYO_LPSC1",
+                "organization": "Mayo Clinic Laboratories",
+                "title": "Lipid Panel, Serum",
+                "test_identifier": "LPSC1",
+                "section": "Reference Values (pages 2–3)",
+                "url": "https://www.mayocliniclabs.com/api/sitecore/testcatalog/TestCatalogSetupPDF?testid=616696",
+                "parameters": [
+                    "total_cholesterol",
+                    "ldl_cholesterol",
+                    "hdl_cholesterol",
+                    "triglycerides",
+                    "non_hdl_cholesterol"
+                ]
+            },
+            {
+                "source_id": "QUEST_19543",
+                "organization": "Quest Diagnostics",
+                "title": "Lipid Panel with Ratios",
+                "test_identifier": "19543",
+                "section": "Reference Range(s)",
+                "url": "https://testdirectory.questdiagnostics.com/test/test-detail/19543/lipid-panel-with-ratios?cc=MASTER&p=r",
+                "alternate_url": "https://testdirectory.questdiagnostics.com/test/test-detail/19543/?cc=TMP",
+                "parameters": [
+                    "total_cholesterol_hdl_ratio",
+                    "ldl_hdl_ratio"
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,182 @@
+{
+  "original": [
+    {
+      "question": "My father got his blood test report. Is everything okay with him?",
+      "response": {
+        "reply": "Not all of his cholesterol results are within the laboratory’s stated ranges; the summary below shows the main findings.\n\n- 🔴 **Total Cholesterol:** 254 (should be below 200)\n- 🔴 **Bad Cholesterol (LDL):** 170 (should be below 100)\n- 🟠 **Good Cholesterol (HDL):** 38 (should be at least 40)\n- 🔴 **Triglycerides:** 232 (should be below 150)\n\nAll readings are in **mg/dL**.\n\nIt would be helpful for him to review these results with his doctor, who can consider them alongside his health history.",
+        "suggested_questions": [
+          "Which result needs the most attention?",
+          "Can you explain this in simple words?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "I don't understand these medical terms. Can you explain what's wrong in simple words?",
+      "response": {
+        "reply": "His report marks total cholesterol and LDL as **High**, HDL as **Low**, and triglycerides as **High**. In simple terms, LDL is a kind of cholesterol that can build up in blood vessels, HDL helps carry extra cholesterol away, and triglycerides are another kind of fat in the blood. These results alone don’t diagnose a heart problem; his doctor can interpret them along with his health history.",
+        "suggested_questions": [
+          "What can affect these results?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "Which result should I worry about the most?",
+      "response": {
+        "reply": "I understand wanting to know what deserves attention. His LDL is one result worth discussing with his doctor: the report marks it High, and too much LDL can build up inside blood vessels. This does not tell us his overall heart risk or diagnose a heart problem by itself.\n\n- 🔴 **Bad Cholesterol (LDL):** 170 mg/dL (should be below 100)",
+        "suggested_questions": [
+          "What could help improve his LDL?",
+          "How is the need for medication decided?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "Can you show me all his readings with their normal ranges?",
+      "response": {
+        "reply": "His cholesterol report is from a sample collected on June 24, 2026.\n\n- 🔴 **Total Cholesterol:** 254 (should be below 200)\n- 🔴 **Bad Cholesterol (LDL):** 170 (should be below 100)\n- 🟠 **Good Cholesterol (HDL):** 38 (should be at least 40)\n- 🔴 **Triglycerides:** 232 (should be below 150)\n- 🔴 **Non-HDL Cholesterol:** 216 (should be below 130)\n- 🔴 **Total Cholesterol/HDL Ratio:** 6.7 (should be below 5.0)\n- 🔴 **LDL/HDL Ratio:** 4.5 (should be below 3.0)\n\nReadings are in **mg/dL**. Ratios have no units.\n\n6 high, 1 low.\n\nThe ranges shown are the laboratory’s stated ranges. The LDL/HDL ratio is reported high against its lab range; “Average Risk” is a category for that ratio only, not his overall heart risk.",
+        "suggested_questions": [
+          "What do the ratios compare?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "Has his cholesterol improved compared to last time?",
+      "response": {
+        "reply": "I can’t tell whether his cholesterol has improved because only one report is available: the sample was collected on June 24, 2026. An earlier cholesterol report is needed for comparison.",
+        "suggested_questions": [
+          "What earlier report should I upload so we can compare?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "Does he need to start taking cholesterol tablets?",
+      "response": {
+        "reply": "Only his doctor can decide whether he should start cholesterol medicine. That decision depends on his overall health and history, including any heart or blood-vessel problems, diabetes, blood pressure, and other medicines he takes.\n\n- 🔴 **Bad Cholesterol (LDL):** 170 mg/dL (should be below 100)\n\nHe should discuss the result with his doctor before starting or changing any medicine.",
+        "suggested_questions": [
+          "What lifestyle changes could help?",
+          "When should he repeat the test?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    }
+  ],
+  "alternative": [
+    {
+      "question": "Is my dad okay?",
+      "response": {
+        "reply": "I understand why you’re checking. Your dad’s cholesterol report has several results outside the lab’s ranges, so it’s worth reviewing with his doctor; this report alone can’t tell whether he is okay overall.\n\n- 🔴 **Total Cholesterol:** 254 (should be below 200)\n- 🔴 **Bad Cholesterol (LDL):** 170 (should be below 100)\n- 🟠 **Good Cholesterol (HDL):** 38 (should be at least 40)\n- 🔴 **Triglycerides:** 232 (should be below 150)\n\nAll readings are in **mg/dL**.\n\nThe report doesn’t show his overall health. His doctor can interpret these results alongside his health history.",
+        "suggested_questions": [
+          "Which result needs the most attention?",
+          "Can you explain this in simple words?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "Explain simply pls, what does that mean?",
+      "response": {
+        "reply": "Simply, several parts of your dad’s cholesterol results are outside the lab’s ranges. LDL and triglycerides are high, while HDL—the kind that helps carry extra cholesterol away—is low. This is a pattern to discuss with his doctor, but it does not by itself diagnose heart disease or tell us his overall health.",
+        "suggested_questions": [
+          "What can affect these results?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "Anything serious? What matters most?",
+      "response": {
+        "reply": "The results are worth discussing with his doctor, but they do not by themselves show that he has heart disease or that this is an emergency. LDL is one important result to focus on because high LDL can contribute to buildup in blood vessels over time.\n\n- 🔴 **Bad Cholesterol (LDL):** 170 mg/dL (should be below 100)\n\nHis doctor can put this result in context with his health history and the rest of the report.",
+        "suggested_questions": [
+          "What could help improve his LDL?",
+          "How is the need for medication decided?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "Show evry result with its normal range pls",
+      "response": {
+        "reply": "Your dad’s cholesterol report is from a sample collected June 24, 2026. The LDL/HDL ratio’s “Average Risk” label applies only to that ratio; the lab also reports it as high, and it does not describe his overall heart risk.\n\n- 🔴 **Total Cholesterol:** 254 (should be below 200)\n- 🔴 **Bad Cholesterol (LDL):** 170 (should be below 100)\n- 🟠 **Good Cholesterol (HDL):** 38 (should be at least 40)\n- 🔴 **Triglycerides:** 232 (should be below 150)\n- 🔴 **Non-HDL Cholesterol:** 216 (should be below 130)\n- 🔴 **Total Cholesterol/HDL Ratio:** 6.7 (should be below 5.0)\n- 🔴 **LDL/HDL Ratio:** 4.5 (should be below 3.0)\n\nReadings are in **mg/dL**. Ratios have no units.\n\n6 high, 1 low.",
+        "suggested_questions": [
+          "What do the ratios compare?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "Is it better than before?",
+      "response": {
+        "reply": "I can’t tell whether your dad’s cholesterol has improved because only one report is available, so there’s no earlier result to compare. If you share an older cholesterol report, I can compare them.",
+        "suggested_questions": [
+          "What earlier report should I share?",
+          "What can you compare between reports?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "question": "Does he need tablets?",
+      "response": {
+        "reply": "This report alone can’t tell whether your dad needs cholesterol tablets. His doctor can weigh his overall health and history, including blood pressure, diabetes, smoking, and any past heart or blood-vessel problems. It would be reasonable to discuss the result and whether medication is appropriate with his doctor.\n\n- 🔴 **Bad Cholesterol (LDL):** 170 mg/dL (should be below 100)",
+        "suggested_questions": [
+          "What lifestyle changes could help?",
+          "When should he repeat the test?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    }
+  ],
+  "other_panels": [
+    {
+      "panel": "cbc",
+      "question": "Can I see all my results and the normal ranges?",
+      "response": {
+        "reply": "These synthetic software-test results are from a CBC sample collected on December 2, 2026.\n\n- 🟠 **Hemoglobin:** 11.5 g/dL (normal range is 12–16) · Low\n- 🟢 **Platelets:** 245 10^9/L (normal range is 150–400) · Within range\n\n1 low, 1 within range.",
+        "suggested_questions": [],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    },
+    {
+      "panel": "thyroid",
+      "question": "What does my TSH mean in simple words?",
+      "response": {
+        "reply": "TSH is a signal that helps control how much thyroid hormone your body makes. Your synthetic software-test result is marked low against the lab’s range; TSH by itself cannot show the cause or diagnose a thyroid problem.",
+        "suggested_questions": [
+          "What can affect these results?"
+        ],
+        "is_out_of_scope": false,
+        "is_urgent": false
+      }
+    }
+  ],
+  "initial_cbc_attempt": {
+    "panel": "cbc",
+    "question": "Can I see all my results and the normal ranges?",
+    "response": {
+      "reply": "I couldn't verify that specific detail against your available report data, so I didn't include an unconfirmed figure. (These are synthetic software-test results.)",
+      "suggested_questions": [],
+      "is_out_of_scope": false,
+      "is_urgent": false
+    },
+    "validation_errors": [
+      "unknown_parameter_claim"
+    ]
+  }
+}
